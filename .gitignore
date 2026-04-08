@@ -1,0 +1,5 @@
+out/
+*.class
+reports/*.txt
+.vscode/
+.DS_Store
